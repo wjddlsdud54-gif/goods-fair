@@ -1,6 +1,6 @@
 {
   "_안내": "행사 정보는 공식 사이트·보도자료·행사 캘린더에서 모은 것입니다. 시간·가격이 비어 있는 행사는 아직 발표되지 않은 것이에요. 방문 전에 꼭 공식 공지를 확인하세요.",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-01",
   "events": [
     {
       "id": "hoyoland-2026",
@@ -9030,10 +9030,16 @@
         },
         {
           "title": "부스 배치도",
-          "body": "주최 측 공지에 따르면 부스 배치도는 11월 30일(월) 오후 6시에 공개될 예정이에요."
+          "body": "11월 30일에 공식 홈페이지에 부스 배치도가 공개됐어요. 앱의 배치도나 공식 홈페이지 '부스배치도' 메뉴에서 볼 수 있어요."
         }
       ],
-      "guideSource": "https://illustrationkorea.co.kr/suwon/visitors/guide/"
+      "guideSource": "https://illustrationkorea.co.kr/suwon/visitors/guide/",
+      "boothMap": {
+        "imageUrl": "https://d315x4xj2fs2tq.cloudfront.net/wp-content/uploads/sites/9/2026/11/01013824/2026-suwonilko_floorplan_261130.png",
+        "link": "https://illustrationkorea.co.kr/suwon/map/",
+        "note": "공식 홈페이지 부스배치도 페이지에서 크게(PDF) 볼 수 있어요. 배치도는 변경될 수 있어요.",
+        "source": "https://illustrationkorea.co.kr/suwon/map/"
+      }
     },
     {
       "id": "comicworld-winter-2026",
@@ -9110,21 +9116,45 @@
       ],
       "startDate": "2026-12-19",
       "endDate": "2026-12-20",
-      "hours": "",
-      "venue": "킨텍스",
+      "hours": "12:00 ~ 17:00 (부스 입장 10:00)",
+      "venue": "킨텍스 제2전시장 6홀",
       "address": "경기 고양시 일산서구 킨텍스로 217-60",
       "lat": 37.6688,
       "lng": 126.7453,
       "region": "경기",
       "price": "입장권 3,000원 (코믹월드 쇼핑몰 판매)",
-      "description": "스티커, 메모지, 엽서 등 창작 문구와 일러스트 굿즈를 만나는 행사. 전시홀·시간·가격은 아직 발표 전이에요. (지도 위치는 대략적인 위치예요)",
+      "description": "스티커, 메모지, 엽서 등 창작 문구와 일러스트 굿즈를 만나는 행사. 입장 시간은 현장 상황에 따라 바뀔 수 있어요. (지도 위치는 대략적인 위치예요)",
       "image": "",
-      "source": "https://comicw.net/moongu/",
+      "source": "https://comicw.net/notice_mg/68",
       "links": {
         "homepage": "https://comicw.net/moongu/",
         "instagram": "",
         "x": "https://x.com/moongu_fair",
-        "ticket": "https://comicw.net/shop/"
+        "ticket": "https://comicw.net/shop/item.php?it_id=1791953331"
+      },
+      "guide": [
+        {
+          "title": "운영 시간",
+          "body": "부스 입장 10:00, 관람객 입장·행사 시작 12:00, 종료 17:00이에요.\n당일 상황에 따라 입장 시간이 바뀔 수 있어요."
+        },
+        {
+          "title": "입장 방법",
+          "body": "예매한 사람은 도착 후 발권 줄에 서서, 코믹월드 모바일 [티켓 조회] 화면을 스태프에게 보여주고 실물 티켓을 받아요.\n여러 장을 샀다면 예매한 사람이 한꺼번에 받아야 해요. 티켓 조회는 행사 1~2일 전부터 돼요."
+        },
+        {
+          "title": "짐 보관",
+          "body": "행사장 안에 스스로 맡기는 물품보관소가 있어요. 로비·공용 공간에 짐을 두면 분실물로 처리될 수 있어요."
+        },
+        {
+          "title": "음식",
+          "body": "정해진 휴게 공간에서만 먹을 수 있고, 외부 음식은 가져올 수 없어요."
+        }
+      ],
+      "guideSource": "https://comicw.net/notice_mg/68",
+      "boothMap": {
+        "link": "https://comicw.net/moongu/booth_map.php?fare_id=36",
+        "note": "공식 배치도 페이지예요. 배치도 그림은 행사 1주 전쯤 공개될 예정이고, 지금은 확정 부스 번호 목록만 있어요. 배치도는 변경될 수 있어요.",
+        "source": "https://comicw.net/notice_mg/68"
       }
     },
     {
