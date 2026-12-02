@@ -1,4 +1,30 @@
 {
   "_안내": "끝난 지 60일이 지난 행사를 보관하는 곳이에요. 앱의 지난 행사 아카이브에 연도별로 보여요.",
-  "events": []
+  "events": [
+    {
+      "id": "powerotaking-2",
+      "name": "제2회 파워덕질 페스티벌",
+      "categories": [
+        "동인·코스프레"
+      ],
+      "startDate": "2026-10-03",
+      "endDate": "2026-10-03",
+      "hours": "13:00 ~ 18:00",
+      "venue": "진주 문화생산자센터 · 로데오거리",
+      "address": "경남 진주시 촉석로190번길 일대",
+      "lat": 35.1936,
+      "lng": 128.0838,
+      "region": "경남",
+      "price": "",
+      "description": "코스프레, 무대 공연, 이벤트, 마켓, 먹거리가 함께하는 지역 서브컬처 축제.\n(지도 위치는 대략적인 위치예요)",
+      "image": "",
+      "source": "https://comicw.net/c/412",
+      "links": {
+        "homepage": "https://powerotaking.dothome.co.kr/gall",
+        "instagram": "",
+        "x": "",
+        "ticket": ""
+      }
+    }
+  ]
 }
