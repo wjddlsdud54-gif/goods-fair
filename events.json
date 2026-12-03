@@ -1,6 +1,6 @@
 {
   "_안내": "행사 정보는 공식 사이트·보도자료·행사 캘린더에서 모은 것입니다. 시간·가격이 비어 있는 행사는 아직 발표되지 않은 것이에요. 방문 전에 꼭 공식 공지를 확인하세요.",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "events": [
     {
       "id": "hoyoland-2026",
@@ -26,57 +26,6 @@
         "instagram": "",
         "x": "",
         "ticket": "https://www.ticketlink.co.kr/"
-      }
-    },
-    {
-      "id": "dfesta-35",
-      "name": "제35회 디.페스타",
-      "categories": [
-        "동인·코스프레"
-      ],
-      "startDate": "2026-10-03",
-      "endDate": "2026-10-04",
-      "hours": "",
-      "venue": "세텍(SETEC)",
-      "address": "서울 강남구 남부순환로 3104",
-      "lat": 37.4943,
-      "lng": 127.0661,
-      "region": "서울",
-      "price": "",
-      "description": "창작·2차 창작 동인 행사.",
-      "image": "",
-      "source": "https://comicw.net/c/372",
-      "links": {
-        "homepage": "https://dongne.co/",
-        "instagram": "",
-        "x": "",
-        "ticket": ""
-      }
-    },
-    {
-      "id": "comicworld-337-ulsan",
-      "name": "코믹월드 337 울산",
-      "categories": [
-        "애니·만화",
-        "동인·코스프레"
-      ],
-      "startDate": "2026-10-03",
-      "endDate": "2026-10-04",
-      "hours": "11:00 ~ 16:30",
-      "venue": "울산전시컨벤션센터(UECO) 전관",
-      "address": "울산 울주군 삼남읍 울산역로 255",
-      "lat": 35.5536,
-      "lng": 129.1392,
-      "region": "울산",
-      "price": "",
-      "description": "만화·애니메이션 동인 행사. 회지·굿즈 부스와 코스프레를 즐길 수 있어요.",
-      "image": "",
-      "source": "https://comicw.net/c/404",
-      "links": {
-        "homepage": "https://comicw.net/",
-        "instagram": "",
-        "x": "https://x.com/comicw",
-        "ticket": "https://comicw.net/shop/"
       }
     },
     {
@@ -9079,8 +9028,8 @@
       "guideSource": "https://comicw.net/e/340/8",
       "boothMap": {
         "link": "https://comicw.net/map/340/",
-        "note": "코믹월드 공식 배치도 페이지예요. 지도를 확대하면 부스 번호가 보여요. 배치도는 변경될 수 있어요.",
-        "source": "https://comicw.net/map/"
+        "note": "11월 27일 배치도 1.0 버전이 공개됐어요. 코믹월드 공식 배치도 페이지에서 지도를 확대하면 부스 번호가 보여요. 배치도는 변경될 수 있어요.",
+        "source": "https://m.comicw.net/free/18065"
       }
     },
     {

@@ -2,6 +2,57 @@
   "_안내": "끝난 지 60일이 지난 행사를 보관하는 곳이에요. 앱의 지난 행사 아카이브에 연도별로 보여요.",
   "events": [
     {
+      "id": "dfesta-35",
+      "name": "제35회 디.페스타",
+      "categories": [
+        "동인·코스프레"
+      ],
+      "startDate": "2026-10-03",
+      "endDate": "2026-10-04",
+      "hours": "",
+      "venue": "세텍(SETEC)",
+      "address": "서울 강남구 남부순환로 3104",
+      "lat": 37.4943,
+      "lng": 127.0661,
+      "region": "서울",
+      "price": "",
+      "description": "창작·2차 창작 동인 행사.",
+      "image": "",
+      "source": "https://comicw.net/c/372",
+      "links": {
+        "homepage": "https://dongne.co/",
+        "instagram": "",
+        "x": "",
+        "ticket": ""
+      }
+    },
+    {
+      "id": "comicworld-337-ulsan",
+      "name": "코믹월드 337 울산",
+      "categories": [
+        "애니·만화",
+        "동인·코스프레"
+      ],
+      "startDate": "2026-10-03",
+      "endDate": "2026-10-04",
+      "hours": "11:00 ~ 16:30",
+      "venue": "울산전시컨벤션센터(UECO) 전관",
+      "address": "울산 울주군 삼남읍 울산역로 255",
+      "lat": 35.5536,
+      "lng": 129.1392,
+      "region": "울산",
+      "price": "",
+      "description": "만화·애니메이션 동인 행사. 회지·굿즈 부스와 코스프레를 즐길 수 있어요.",
+      "image": "",
+      "source": "https://comicw.net/c/404",
+      "links": {
+        "homepage": "https://comicw.net/",
+        "instagram": "",
+        "x": "https://x.com/comicw",
+        "ticket": "https://comicw.net/shop/"
+      }
+    },
+    {
       "id": "powerotaking-2",
       "name": "제2회 파워덕질 페스티벌",
       "categories": [
