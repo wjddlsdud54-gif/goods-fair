@@ -1,33 +1,7 @@
 {
   "_안내": "행사 정보는 공식 사이트·보도자료·행사 캘린더에서 모은 것입니다. 시간·가격이 비어 있는 행사는 아직 발표되지 않은 것이에요. 방문 전에 꼭 공식 공지를 확인하세요.",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "events": [
-    {
-      "id": "hoyoland-2026",
-      "name": "호요랜드 2026",
-      "categories": [
-        "게임",
-        "동인·코스프레"
-      ],
-      "startDate": "2026-10-02",
-      "endDate": "2026-10-05",
-      "hours": "10.2~3 10:00~18:00 / 10.4~5 10:00~19:00",
-      "venue": "킨텍스 제2전시장 7·8홀",
-      "address": "경기 고양시 일산서구 킨텍스로 217-59",
-      "lat": 37.6702,
-      "lng": 126.7456,
-      "region": "경기",
-      "price": "29,000원 (100% 사전 예약, 현장 판매 없음)",
-      "description": "원신, 붕괴: 스타레일, 젠레스 존 제로, 붕괴3rd 등 호요버스 게임들의 오프라인 축제.\n예약한 시간대(A~F조)에 맞춰 입장해요.",
-      "image": "",
-      "source": "https://goyangcon.com/events/hoyoland-2026-kintex/",
-      "links": {
-        "homepage": "",
-        "instagram": "",
-        "x": "",
-        "ticket": "https://www.ticketlink.co.kr/"
-      }
-    },
     {
       "id": "moongu-2026-fall",
       "name": "문구전 2026 가을",
@@ -9174,6 +9148,32 @@
       }
     },
     {
+      "id": "comicworld-341-ilsan",
+      "name": "코믹월드 341 일산",
+      "categories": [
+        "애니·만화",
+        "동인·코스프레"
+      ],
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-10",
+      "hours": "",
+      "venue": "킨텍스 제1전시장",
+      "address": "경기 고양시 일산서구 킨텍스로 217-60",
+      "lat": 37.6688,
+      "lng": 126.7453,
+      "region": "경기",
+      "price": "",
+      "description": "만화·애니메이션 동인 행사. 회지·굿즈 부스와 코스프레를 즐길 수 있어요.",
+      "image": "",
+      "source": "https://comicw.net/booth",
+      "links": {
+        "homepage": "https://comicw.net/",
+        "instagram": "",
+        "x": "https://x.com/comicw",
+        "ticket": "https://comicw.net/shop/"
+      }
+    },
+    {
       "id": "k-illustfair-seoul-2027",
       "name": "K-일러스트레이션페어 서울 2027",
       "categories": [
@@ -9226,6 +9226,56 @@
       }
     },
     {
+      "id": "dfesta-36",
+      "name": "제36회 디.페스타",
+      "categories": [
+        "동인·코스프레"
+      ],
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-30",
+      "hours": "",
+      "venue": "양재 aT센터",
+      "address": "서울 서초구 강남대로 27",
+      "lat": 37.4688,
+      "lng": 127.0391,
+      "region": "서울",
+      "price": "",
+      "description": "창작·2차 창작 동인 행사.",
+      "image": "",
+      "source": "https://dongne.co/events?status=upcoming",
+      "links": {
+        "homepage": "https://dongne.co/",
+        "instagram": "",
+        "x": "https://x.com/dong_ne",
+        "ticket": ""
+      }
+    },
+    {
+      "id": "novel-only-07",
+      "name": "아아─, 이것이 『소설』이라는 것이다. Chapter 7",
+      "categories": [
+        "동인·코스프레"
+      ],
+      "startDate": "2027-01-31",
+      "endDate": "2027-01-31",
+      "hours": "",
+      "venue": "양재 aT센터",
+      "address": "서울 서초구 강남대로 27",
+      "lat": 37.4688,
+      "lng": 127.0391,
+      "region": "서울",
+      "price": "",
+      "description": "소설 원작 작품을 다루는 동인 온리전.",
+      "image": "",
+      "source": "https://dongne.co/events?status=upcoming",
+      "links": {
+        "homepage": "https://dongne.co/",
+        "instagram": "",
+        "x": "https://x.com/dong_ne",
+        "ticket": ""
+      }
+    },
+    {
       "id": "illustar-fes-15",
       "name": "일러스타 페스 15",
       "categories": [
@@ -9253,6 +9303,32 @@
       }
     },
     {
+      "id": "comicworld-342-suwon",
+      "name": "코믹월드 342 수원",
+      "categories": [
+        "애니·만화",
+        "동인·코스프레"
+      ],
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-14",
+      "hours": "",
+      "venue": "수원메쎄 (전관)",
+      "address": "경기 수원시 권선구 세화로134번길 37",
+      "lat": 37.2652,
+      "lng": 126.9997,
+      "region": "경기",
+      "price": "",
+      "description": "만화·애니메이션 동인 행사. 회지·굿즈 부스와 코스프레를 즐길 수 있어요.",
+      "image": "",
+      "source": "https://comicw.net/booth",
+      "links": {
+        "homepage": "https://comicw.net/",
+        "instagram": "",
+        "x": "https://x.com/comicw",
+        "ticket": "https://comicw.net/shop/"
+      }
+    },
+    {
       "id": "illustkorea-daegu-2027",
       "name": "2027 대구 일러스트코리아",
       "categories": [
@@ -9275,6 +9351,32 @@
         "instagram": "https://www.instagram.com/illustrationkorea/",
         "x": "",
         "ticket": "https://illustrationkorea.co.kr/exco/registration/#/pre-reg"
+      }
+    },
+    {
+      "id": "comicworld-343-busan",
+      "name": "코믹월드 343 부산",
+      "categories": [
+        "애니·만화",
+        "동인·코스프레"
+      ],
+      "startDate": "2027-02-27",
+      "endDate": "2027-02-28",
+      "hours": "",
+      "venue": "벡스코(BEXCO) 제1전시장",
+      "address": "부산 해운대구 APEC로 55",
+      "lat": 35.1691,
+      "lng": 129.136,
+      "region": "부산",
+      "price": "",
+      "description": "만화·애니메이션 동인 행사. 회지·굿즈 부스와 코스프레를 즐길 수 있어요.\n주최 측이 남부 지역 행사 개최가 어려울 수 있다고 알린 적이 있어요. 가기 전에 공식 공지를 꼭 확인해 주세요.",
+      "image": "",
+      "source": "https://comicw.net/booth",
+      "links": {
+        "homepage": "https://comicw.net/",
+        "instagram": "",
+        "x": "https://x.com/comicw",
+        "ticket": "https://comicw.net/shop/"
       }
     },
     {
@@ -9326,6 +9428,32 @@
         "instagram": "",
         "x": "",
         "ticket": ""
+      }
+    },
+    {
+      "id": "comicworld-344-ilsan",
+      "name": "코믹월드 344 일산",
+      "categories": [
+        "애니·만화",
+        "동인·코스프레"
+      ],
+      "startDate": "2027-03-20",
+      "endDate": "2027-03-21",
+      "hours": "",
+      "venue": "킨텍스 제1전시장",
+      "address": "경기 고양시 일산서구 킨텍스로 217-60",
+      "lat": 37.6688,
+      "lng": 126.7453,
+      "region": "경기",
+      "price": "",
+      "description": "만화·애니메이션 동인 행사. 회지·굿즈 부스와 코스프레를 즐길 수 있어요.",
+      "image": "",
+      "source": "https://comicw.net/booth",
+      "links": {
+        "homepage": "https://comicw.net/",
+        "instagram": "",
+        "x": "https://x.com/comicw",
+        "ticket": "https://comicw.net/shop/"
       }
     }
   ]

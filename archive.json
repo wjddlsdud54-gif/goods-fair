@@ -2,6 +2,32 @@
   "_안내": "끝난 지 60일이 지난 행사를 보관하는 곳이에요. 앱의 지난 행사 아카이브에 연도별로 보여요.",
   "events": [
     {
+      "id": "hoyoland-2026",
+      "name": "호요랜드 2026",
+      "categories": [
+        "게임",
+        "동인·코스프레"
+      ],
+      "startDate": "2026-10-02",
+      "endDate": "2026-10-05",
+      "hours": "10.2~3 10:00~18:00 / 10.4~5 10:00~19:00",
+      "venue": "킨텍스 제2전시장 7·8홀",
+      "address": "경기 고양시 일산서구 킨텍스로 217-59",
+      "lat": 37.6702,
+      "lng": 126.7456,
+      "region": "경기",
+      "price": "29,000원 (100% 사전 예약, 현장 판매 없음)",
+      "description": "원신, 붕괴: 스타레일, 젠레스 존 제로, 붕괴3rd 등 호요버스 게임들의 오프라인 축제.\n예약한 시간대(A~F조)에 맞춰 입장해요.",
+      "image": "",
+      "source": "https://goyangcon.com/events/hoyoland-2026-kintex/",
+      "links": {
+        "homepage": "",
+        "instagram": "",
+        "x": "",
+        "ticket": "https://www.ticketlink.co.kr/"
+      }
+    },
+    {
       "id": "dfesta-35",
       "name": "제35회 디.페스타",
       "categories": [
