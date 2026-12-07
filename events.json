@@ -1,6 +1,6 @@
 {
   "_안내": "행사 정보는 공식 사이트·보도자료·행사 캘린더에서 모은 것입니다. 시간·가격이 비어 있는 행사는 아직 발표되지 않은 것이에요. 방문 전에 꼭 공식 공지를 확인하세요.",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-08",
   "events": [
     {
       "id": "moongu-2026-fall",
@@ -9144,8 +9144,19 @@
         "homepage": "https://ocreo.kr/",
         "instagram": "https://www.instagram.com/seoulillustrationfair/",
         "x": "https://x.com/SIF_office",
-        "ticket": ""
-      }
+        "ticket": "https://nol.yanolja.com/ticket/products/26012816"
+      },
+      "guide": [
+        {
+          "title": "입장 방법",
+          "body": "티켓은 행사장 현장에서만 받을 수 있어요.\n입장 마감은 끝나기 1시간 전(17:00)이에요.\n입장 팔찌를 차고 있으면 같은 날 다시 들어올 수 있고, 관람 시간 제한은 없어요."
+        },
+        {
+          "title": "환불",
+          "body": "NOL 티켓 예매는 관람일 10일 전까지 장당 2,000원(티켓값의 10% 이내), 9~7일 전 10%, 6~3일 전 20%, 2일 전부터 취소 마감까지 30% 수수료가 붙어요.\n예매한 날 자정 전에 취소하면 수수료 없이 취소돼요. 취소 마감 뒤에는 환불이 안 돼요."
+        }
+      ],
+      "guideSource": "https://nol.yanolja.com/ticket/products/26012816"
     },
     {
       "id": "comicworld-341-ilsan",
