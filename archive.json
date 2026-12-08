@@ -2,6 +2,32 @@
   "_안내": "끝난 지 60일이 지난 행사를 보관하는 곳이에요. 앱의 지난 행사 아카이브에 연도별로 보여요.",
   "events": [
     {
+      "id": "moongu-2026-fall",
+      "name": "문구전 2026 가을",
+      "categories": [
+        "일러스트",
+        "캐릭터·굿즈"
+      ],
+      "startDate": "2026-10-09",
+      "endDate": "2026-10-09",
+      "hours": "12:00 ~ 17:00",
+      "venue": "세종대학교 광개토관",
+      "address": "서울 광진구 능동로 209",
+      "lat": 37.5503,
+      "lng": 127.0736,
+      "region": "서울",
+      "price": "",
+      "description": "스티커, 메모지, 엽서 등 창작 문구와 일러스트 굿즈를 만나는 행사.",
+      "image": "",
+      "source": "https://comicw.net/c/405",
+      "links": {
+        "homepage": "https://comicw.net/moongu/",
+        "instagram": "",
+        "x": "",
+        "ticket": ""
+      }
+    },
+    {
       "id": "hoyoland-2026",
       "name": "호요랜드 2026",
       "categories": [

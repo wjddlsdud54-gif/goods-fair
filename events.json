@@ -1,33 +1,7 @@
 {
   "_안내": "행사 정보는 공식 사이트·보도자료·행사 캘린더에서 모은 것입니다. 시간·가격이 비어 있는 행사는 아직 발표되지 않은 것이에요. 방문 전에 꼭 공식 공지를 확인하세요.",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "events": [
-    {
-      "id": "moongu-2026-fall",
-      "name": "문구전 2026 가을",
-      "categories": [
-        "일러스트",
-        "캐릭터·굿즈"
-      ],
-      "startDate": "2026-10-09",
-      "endDate": "2026-10-09",
-      "hours": "12:00 ~ 17:00",
-      "venue": "세종대학교 광개토관",
-      "address": "서울 광진구 능동로 209",
-      "lat": 37.5503,
-      "lng": 127.0736,
-      "region": "서울",
-      "price": "",
-      "description": "스티커, 메모지, 엽서 등 창작 문구와 일러스트 굿즈를 만나는 행사.",
-      "image": "",
-      "source": "https://comicw.net/c/405",
-      "links": {
-        "homepage": "https://comicw.net/moongu/",
-        "instagram": "",
-        "x": "",
-        "ticket": ""
-      }
-    },
     {
       "id": "omatsuri-2026",
       "name": "한일축제한마당 2026 in Seoul",
@@ -9091,9 +9065,10 @@
       ],
       "guideSource": "https://comicw.net/notice_mg/68",
       "boothMap": {
-        "link": "https://comicw.net/moongu/booth_map.php?fare_id=36",
-        "note": "공식 배치도 페이지예요. 배치도 그림은 행사 1주 전쯤 공개될 예정이고, 지금은 확정 부스 번호 목록만 있어요. 배치도는 변경될 수 있어요.",
-        "source": "https://comicw.net/notice_mg/68"
+        "link": "https://comicw.net/notice_mg/73",
+        "note": "12월 7일 공식 배치도 공지가 올라왔어요. 부스 번호와 참가 요일(양일·토·일)은 공식 공지에서 볼 수 있어요. 배치도는 변경될 수 있어요.",
+        "source": "https://comicw.net/notice_mg/73",
+        "imageUrl": "https://comicw.net/data/editor/2612/a6ec7f748b11cdd848be758d94cdbd29_1796637857_2226-b879656d.jpg"
       }
     },
     {
