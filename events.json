@@ -1,40 +1,7 @@
 {
   "_안내": "행사 정보는 공식 사이트·보도자료·행사 캘린더에서 모은 것입니다. 시간·가격이 비어 있는 행사는 아직 발표되지 않은 것이에요. 방문 전에 꼭 공식 공지를 확인하세요.",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "events": [
-    {
-      "id": "illustar-fes-14",
-      "name": "일러스타 페스 14",
-      "categories": [
-        "일러스트",
-        "게임",
-        "동인·코스프레"
-      ],
-      "startDate": "2026-10-10",
-      "endDate": "2026-10-11",
-      "hours": "",
-      "venue": "킨텍스 제1전시장 4·5홀",
-      "address": "경기 고양시 일산서구 킨텍스로 217-60",
-      "lat": 37.6688,
-      "lng": 126.7453,
-      "region": "경기",
-      "price": "얼리 입장권 15,000원 / 일반 입장권 8,000원",
-      "description": "일러스트, 게임, 코스프레, 버추얼 크리에이터, 음악 공연까지 즐기는 종합 서브컬처 축제.\n보컬로이드 이벤트 '초 보카스타 3'과 게임 쇼케이스가 함께 열려요.",
-      "image": "",
-      "source": "https://www.khgames.co.kr/news/articleView.html?idxno=308725",
-      "links": {
-        "homepage": "https://illustar.net/",
-        "instagram": "",
-        "x": "https://x.com/illustar_fes",
-        "ticket": ""
-      },
-      "boothMap": {
-        "link": "https://x.com/illustar_notice",
-        "note": "일러스타 페스는 행사장·서클 배치도를 공식 안내 계정(X)에 올려요.",
-        "source": "https://x.com/illustar_notice",
-        "groups": []
-      }
-    },
     {
       "id": "dccf-2026",
       "name": "제5회 대구콘텐츠페어 (DCCF 2026)",
@@ -8104,7 +8071,7 @@
       "lat": 37.2652,
       "lng": 126.9997,
       "region": "경기",
-      "price": "10,000원 (사전등록 후 12/10까지 결제하면 5,000원) / 중고생 현장 5,000원 / 미취학·초등학생·장애인·국가유공자 무료",
+      "price": "10,000원 (사전등록 후 12/10까지 결제하면 5,000원) / 중고생 현장 5,000원 / 미취학·초등학생·장애인·국가유공자·2027학년도 수험생(본인, 증빙 필요) 무료",
       "description": "일러스트·디자인·아트 작가와 브랜드의 작품·굿즈를 보고 사는 일러스트 전시 행사.\n홈페이지에서 사전 등록할 수 있어요.",
       "image": "",
       "source": "https://illustrationkorea.co.kr/suwon/visitors/guide/",
@@ -8117,7 +8084,7 @@
       "guide": [
         {
           "title": "입장권",
-          "body": "정가 10,000원이에요. 사전등록하고 12월 10일까지 결제하면 5,000원이에요.\n중고생은 현장에서 5,000원(나이 확인 서류 필요), 초등학생·미취학·장애인·국가유공자는 무료예요(증명서 필요).\n1인 1일 1매이고, 다른 날 다시 들어갈 수 없어요."
+          "body": "정가 10,000원이에요. 사전등록하고 12월 10일까지 결제하면 5,000원이에요.\n중고생은 현장에서 5,000원(나이 확인 서류 필요), 초등학생·미취학·장애인·국가유공자·2027학년도 수험생 본인은 무료예요(증명서 필요).\n1인 1일 1매이고, 다른 날 다시 들어갈 수 없어요."
         },
         {
           "title": "입장 방법",
@@ -8125,16 +8092,15 @@
         },
         {
           "title": "부스 배치도",
-          "body": "11월 30일에 공식 홈페이지에 부스 배치도가 공개됐어요. 앱의 배치도나 공식 홈페이지 '부스배치도' 메뉴에서 볼 수 있어요."
+          "body": "12월 3일 버전의 부스 배치도가 공식 홈페이지에 올라왔어요. 앱의 배치도나 공식 홈페이지 '부스배치도' 메뉴에서 볼 수 있어요."
         }
       ],
       "guideSource": "https://illustrationkorea.co.kr/suwon/visitors/guide/",
       "boothMap": {
-        "imageUrl": "https://d315x4xj2fs2tq.cloudfront.net/wp-content/uploads/sites/9/2026/11/01013824/2026-suwonilko_floorplan_261130.png",
+        "imageUrl": "https://d315x4xj2fs2tq.cloudfront.net/wp-content/uploads/sites/9/2026/12/03192849/2026-suwonilko_floorplan_261203.png",
         "link": "https://illustrationkorea.co.kr/suwon/map/",
-        "note": "공식 홈페이지 부스배치도 페이지에서 크게(PDF) 볼 수 있어요. 배치도는 변경될 수 있어요.",
-        "source": "https://illustrationkorea.co.kr/suwon/map/",
-        "image": "maps/illustkorea-suwon-2026.png"
+        "note": "부스배치도 12월 3일 버전이에요. 공식 홈페이지 부스배치도 페이지에서 크게(PDF) 볼 수 있어요. 배치도는 변경될 수 있어요.",
+        "source": "https://illustrationkorea.co.kr/suwon/map/"
       }
     },
     {
@@ -8200,7 +8166,8 @@
       "boothMap": {
         "link": "https://comicw.net/map/340/",
         "note": "11월 27일 배치도 1.0 버전이 공개됐어요. 코믹월드 공식 배치도 페이지에서 지도를 확대하면 부스 번호가 보여요. 배치도는 변경될 수 있어요.",
-        "source": "https://m.comicw.net/free/18065"
+        "source": "https://m.comicw.net/free/18065",
+        "imageUrl": "https://comicw.net/data/file/free/promo_95c3e33439b96e0f564e650bc20d1c66.png"
       }
     },
     {
@@ -8211,7 +8178,7 @@
       ],
       "startDate": "2026-12-18",
       "endDate": "2026-12-20",
-      "hours": "10:00 ~ 18:00",
+      "hours": "10:00 ~ 18:00 (입장 마감 17:00)",
       "venue": "SETEC(세텍) 제1·2전시장",
       "address": "서울 강남구 남부순환로 3104",
       "lat": 37.4963,
@@ -8222,8 +8189,8 @@
       "image": "",
       "source": "https://nol.yanolja.com/ticket/products/26014698",
       "links": {
-        "homepage": "",
-        "instagram": "",
+        "homepage": "https://beaverrocks.com/",
+        "instagram": "https://www.instagram.com/beaver.rocks/",
         "x": "",
         "ticket": "https://nol.yanolja.com/ticket/products/26014698"
       },
@@ -8239,9 +8206,21 @@
         {
           "title": "환불",
           "body": "12월 17일(목) 18:00까지만 취소할 수 있어요. 기한 안에 취소해도 수수료가 붙을 수 있으니 예매 페이지의 취소 규정을 확인하세요."
+        },
+        {
+          "title": "운영 시간",
+          "body": "12월 18일(금)~20일(일) 매일 10:00~18:00, 입장은 17:00까지예요.\n온라인 전시는 12월 한 달 동안 스토브(STOVE)에서 열려요."
+        },
+        {
+          "title": "무대·특별 프로그램",
+          "body": "무대 출연 — 금: 성우 박시윤 / 토·일: 유튜버 김성회 / 토: 코스어 미우뮤·Nyao·삔냥 / 일: 코스어 미우뮤·루아·새양. 자세한 시간표는 나중에 공개돼요.\n기획전시 '비버 클로즈업'(팀 테트라포드·카셀게임즈)과 좀비고등학교 팝업도 열려요. 팝업은 매일 선착순 300명에게 포토카드를 줘요."
+        },
+        {
+          "title": "주차",
+          "body": "세텍 주차장은 처음 30분 1,800원, 이후 5분마다 300원, 하루 최대 21,600원이에요. 행사 중에는 붐빌 수 있어 대중교통이 좋아요(3호선 학여울역 1번 출구)."
         }
       ],
-      "guideSource": "https://nol.yanolja.com/ticket/products/26014698"
+      "guideSource": "https://beaverrocks.com/visitor/ticket"
     },
     {
       "id": "moongu-2026-winter",
@@ -11118,16 +11097,16 @@
       ],
       "startDate": "2027-01-09",
       "endDate": "2027-01-10",
-      "hours": "",
-      "venue": "킨텍스(KINTEX)",
+      "hours": "10:00 ~ 18:00",
+      "venue": "킨텍스 제2전시장 10A홀",
       "address": "경기 고양시 일산서구 킨텍스로 217-60",
       "lat": 37.6688,
       "lng": 126.7453,
       "region": "경기",
-      "price": "",
-      "description": "게임 '명일방주: 엔드필드'의 1주년 오프라인 페스티벌. 2차 창작 판매 부스도 모집했어요. 시간·가격은 아직 발표 전이에요.\n(지도 위치는 대략적인 위치예요)",
+      "price": "1일권 25,000원 (예매 수수료 1,000원 별도, 12월 21일 19:00 티켓링크 판매 시작)",
+      "description": "게임 '명일방주: 엔드필드'의 1주년 오프라인 페스티벌. 무대 이벤트, 성우 토크쇼, 코스프레 퍼레이드와 2차 창작 판매 부스가 있어요.\n입장은 A조 10:00, B조 10:50, C조 11:35로 나뉘어요.\n(지도 위치는 대략적인 위치예요)",
       "image": "",
-      "source": "https://www.invenglobal.com/articles/26865/rhodes-island-teased-in-arknights-endfield-version-16-special-broadcast",
+      "source": "https://www.gametoc.co.kr/news/articleView.html?idxno=113908",
       "links": {
         "homepage": "https://sites.google.com/view/endfield-1st-festival2027",
         "instagram": "",

@@ -2,6 +2,39 @@
   "_안내": "끝난 지 60일이 지난 행사를 보관하는 곳이에요. 앱의 지난 행사 아카이브에 연도별로 보여요.",
   "events": [
     {
+      "id": "illustar-fes-14",
+      "name": "일러스타 페스 14",
+      "categories": [
+        "일러스트",
+        "게임",
+        "동인·코스프레"
+      ],
+      "startDate": "2026-10-10",
+      "endDate": "2026-10-11",
+      "hours": "",
+      "venue": "킨텍스 제1전시장 4·5홀",
+      "address": "경기 고양시 일산서구 킨텍스로 217-60",
+      "lat": 37.6688,
+      "lng": 126.7453,
+      "region": "경기",
+      "price": "얼리 입장권 15,000원 / 일반 입장권 8,000원",
+      "description": "일러스트, 게임, 코스프레, 버추얼 크리에이터, 음악 공연까지 즐기는 종합 서브컬처 축제.\n보컬로이드 이벤트 '초 보카스타 3'과 게임 쇼케이스가 함께 열려요.",
+      "image": "",
+      "source": "https://www.khgames.co.kr/news/articleView.html?idxno=308725",
+      "links": {
+        "homepage": "https://illustar.net/",
+        "instagram": "",
+        "x": "https://x.com/illustar_fes",
+        "ticket": ""
+      },
+      "boothMap": {
+        "link": "https://x.com/illustar_notice",
+        "note": "일러스타 페스는 행사장·서클 배치도를 공식 안내 계정(X)에 올려요.",
+        "source": "https://x.com/illustar_notice",
+        "groups": []
+      }
+    },
+    {
       "id": "omatsuri-2026",
       "name": "한일축제한마당 2026 in Seoul",
       "categories": [
