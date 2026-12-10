@@ -8100,7 +8100,8 @@
         "imageUrl": "https://d315x4xj2fs2tq.cloudfront.net/wp-content/uploads/sites/9/2026/12/03192849/2026-suwonilko_floorplan_261203.png",
         "link": "https://illustrationkorea.co.kr/suwon/map/",
         "note": "부스배치도 12월 3일 버전이에요. 공식 홈페이지 부스배치도 페이지에서 크게(PDF) 볼 수 있어요. 배치도는 변경될 수 있어요.",
-        "source": "https://illustrationkorea.co.kr/suwon/map/"
+        "source": "https://illustrationkorea.co.kr/suwon/map/",
+        "image": "maps/illustkorea-suwon-2026.png"
       }
     },
     {
@@ -8167,7 +8168,8 @@
         "link": "https://comicw.net/map/340/",
         "note": "11월 27일 배치도 1.0 버전이 공개됐어요. 코믹월드 공식 배치도 페이지에서 지도를 확대하면 부스 번호가 보여요. 배치도는 변경될 수 있어요.",
         "source": "https://m.comicw.net/free/18065",
-        "imageUrl": "https://comicw.net/data/file/free/promo_95c3e33439b96e0f564e650bc20d1c66.png"
+        "imageUrl": "https://comicw.net/data/file/free/promo_95c3e33439b96e0f564e650bc20d1c66.png",
+        "image": "maps/comicworld-winter-2026.png"
       }
     },
     {
