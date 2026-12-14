@@ -1,6 +1,6 @@
 {
   "_안내": "행사 정보는 공식 사이트·보도자료·행사 캘린더에서 모은 것입니다. 시간·가격이 비어 있는 행사는 아직 발표되지 않은 것이에요. 방문 전에 꼭 공식 공지를 확인하세요.",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "events": [
     {
       "id": "dccf-2026",
@@ -10728,14 +10728,20 @@
         },
         {
           "title": "무대·특별 프로그램",
-          "body": "무대 출연 — 금: 성우 박시윤 / 토·일: 유튜버 김성회 / 토: 코스어 미우뮤·Nyao·삔냥 / 일: 코스어 미우뮤·루아·새양. 자세한 시간표는 나중에 공개돼요.\n기획전시 '비버 클로즈업'(팀 테트라포드·카셀게임즈)과 좀비고등학교 팝업도 열려요. 팝업은 매일 선착순 300명에게 포토카드를 줘요."
+          "body": "무대 출연 — 금: 성우 박시윤 / 토: 유튜버 김성회, 코스어 미우뮤·Nyao·삔냥, 버추얼 보이 그룹 미라클(MY:RAKL) / 일: 김성회, 코스어 미우뮤·루아·새양.\n시간표는 공식 홈페이지 '무대 프로그램' 페이지에 올라왔고, 현장 사정에 따라 바뀔 수 있어요.\n기획전시 '비버 클로즈업'(팀 테트라포드·카셀게임즈)과 좀비고등학교 팝업도 열려요. 팝업은 매일 선착순 300명에게 포토카드를 줘요."
         },
         {
           "title": "주차",
           "body": "세텍 주차장은 처음 30분 1,800원, 이후 5분마다 300원, 하루 최대 21,600원이에요. 행사 중에는 붐빌 수 있어 대중교통이 좋아요(3호선 학여울역 1번 출구)."
         }
       ],
-      "guideSource": "https://beaverrocks.com/visitor/ticket"
+      "guideSource": "https://beaverrocks.com/visitor/ticket",
+      "boothMap": {
+        "link": "https://beaverrocks.com/visitor/program/map",
+        "note": "공식 홈페이지에 올라온 제1전시관 행사장 지도예요. 전시작은 BLUE(입문)·YELLOW(중급)·RED(고수) 난이도 구역으로 나뉘어 있어요. 배치는 바뀔 수 있어요.",
+        "source": "https://beaverrocks.com/visitor/program/map",
+        "imageUrl": "https://storage.helloreaddy.io/project_files/f1adc0cf-1f2d-4db7-97b7-169e28ce1f35/528a152f-f553-439e-99dd-c3e6f01270da_compressed_1_ko.webp"
+      }
     },
     {
       "id": "dnf-festival-2026",
