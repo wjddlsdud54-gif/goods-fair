@@ -1,6 +1,6 @@
 {
   "_안내": "행사 정보는 공식 사이트·보도자료·행사 캘린더에서 모은 것입니다. 시간·가격이 비어 있는 행사는 아직 발표되지 않은 것이에요. 방문 전에 꼭 공식 공지를 확인하세요.",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "events": [
     {
       "id": "biaf-2026",
@@ -12184,21 +12184,45 @@
       ],
       "startDate": "2027-01-09",
       "endDate": "2027-01-10",
-      "hours": "",
+      "hours": "11:00 ~ 17:30 (얼리 입장 10:30)",
       "venue": "킨텍스 제1전시장",
       "address": "경기 고양시 일산서구 킨텍스로 217-60",
       "lat": 37.6688,
       "lng": 126.7453,
       "region": "경기",
-      "price": "",
-      "description": "만화·애니메이션 동인 행사. 회지·굿즈 부스와 코스프레를 즐길 수 있어요.",
+      "price": "일반 사전 7,000원 / 현장 10,000원 · 얼리 입장 사전 14,000원 / 현장 20,000원 · 코스어 패키지 사전 10,000원 / 현장 15,000원",
+      "description": "만화·애니메이션 동인 행사(회지 테마전). 회지·굿즈 부스와 코스프레를 즐길 수 있어요. 13:00부터 코스프레 무대 이벤트가 있어요.",
       "image": "",
-      "source": "https://comicw.net/booth",
+      "source": "https://comicw.net/e/341/8",
       "links": {
         "homepage": "https://comicw.net/",
         "instagram": "",
         "x": "https://x.com/comicw",
-        "ticket": "https://comicw.net/shop/"
+        "ticket": "https://comicw.net/shop/item.php?it_id=1794361687"
+      },
+      "guide": [
+        {
+          "title": "입장권",
+          "body": "일반·코스어 입장은 사전 예매 7,000원(정가 10,000원), 코스어 패키지(탈의실·물품 보관 포함)는 10,000원(15,000원), 얼리 입장은 14,000원(20,000원)이에요.\n방문할 날짜(토/일)를 골라서 사요. 토요일권 사전 할인은 12월 14일에 끝났고, 일요일권은 1월 8일(금) 18시까지예요. 그 뒤로는 정가로 매진 때까지 팔아요. 한 사람이 최대 4장까지 살 수 있어요."
+        },
+        {
+          "title": "입장 방법",
+          "body": "얼리 입장 10:30, 일반 입장 11:00부터예요. 얼리 입장권은 10:20까지 얼리 줄에 서야 해요(늦으면 일반 입장).\n입장권은 현장에서 코믹월드 모바일 페이지로 확인해요. 일반 입장은 5세 이상, 얼리 입장은 14세 이상이에요."
+        },
+        {
+          "title": "코스프레 참가",
+          "body": "코스프레를 하려면 코스어 입장권이 필요해요. 탈의실·물품 보관을 쓰려면 코스어 패키지를 사야 해요."
+        },
+        {
+          "title": "환불",
+          "body": "온라인 입장권은 행사 당일에는 취소·환불이 안 돼요."
+        }
+      ],
+      "guideSource": "https://comicw.net/shop/item.php?it_id=1794361687",
+      "boothMap": {
+        "link": "https://comicw.net/map/",
+        "note": "아직 341회 동아리 배치도가 올라오지 않았어요. 공개되면 코믹월드 동아리 배치도 페이지에서 볼 수 있어요.",
+        "source": "https://comicw.net/map/"
       }
     },
     {
@@ -12501,6 +12525,32 @@
       "region": "경기",
       "price": "",
       "description": "만화·애니메이션 동인 행사. 회지·굿즈 부스와 코스프레를 즐길 수 있어요.",
+      "image": "",
+      "source": "https://comicw.net/booth",
+      "links": {
+        "homepage": "https://comicw.net/",
+        "instagram": "",
+        "x": "https://x.com/comicw",
+        "ticket": "https://comicw.net/shop/"
+      }
+    },
+    {
+      "id": "comicworld-345-cheongju",
+      "name": "코믹월드 345 청주",
+      "categories": [
+        "애니·만화",
+        "동인·코스프레"
+      ],
+      "startDate": "2027-04-24",
+      "endDate": "2027-04-25",
+      "hours": "",
+      "venue": "청주 오스코(OSCO)",
+      "address": "충북 청주시 흥덕구 오송읍 오송생명로 250",
+      "lat": 36.6275,
+      "lng": 127.3322,
+      "region": "충북",
+      "price": "",
+      "description": "만화·애니메이션 동인 행사. 회지·굿즈 부스와 코스프레를 즐길 수 있어요. 오송역에서 약 1km 떨어져 있어요.",
       "image": "",
       "source": "https://comicw.net/booth",
       "links": {
