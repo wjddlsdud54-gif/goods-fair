@@ -1,6 +1,6 @@
 {
   "_안내": "행사 정보는 공식 사이트·보도자료·행사 캘린더에서 모은 것입니다. 시간·가격이 비어 있는 행사는 아직 발표되지 않은 것이에요. 방문 전에 꼭 공식 공지를 확인하세요.",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-22",
   "events": [
     {
       "id": "biaf-2026",
@@ -12146,7 +12146,7 @@
       "lat": 37.5118,
       "lng": 127.0592,
       "region": "서울",
-      "price": "성인 15,000원 / 청소년 9,000원 / 2020년 이후 출생 무료",
+      "price": "성인 15,000원 / 청소년 9,000원 / 국가유공자 현장 7,000원 / 2020년 이후 출생·장애인 무료 (증빙 필요)",
       "description": "국내 최대 규모의 일러스트레이션 전시·판매 행사(서일페).",
       "image": "",
       "source": "https://www.coex.co.kr/exhibitions/%EC%84%9C%EC%9A%B8%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%A0%ED%8E%98%EC%96%B4v-22/",
@@ -12214,14 +12214,22 @@
           "body": "코스프레를 하려면 코스어 입장권이 필요해요. 탈의실·물품 보관을 쓰려면 코스어 패키지를 사야 해요."
         },
         {
+          "title": "촬영 규칙",
+          "body": "포토존·촬영 구역·코스프레 구역에서만 찍을 수 있어요. 로비 촬영, 삼각대, 조명은 안 돼요.\n코스어나 부스를 찍을 때는 먼저 허락을 받아요."
+        },
+        {
+          "title": "금지 물품",
+          "body": "라이터·성냥, 인라인스케이트·킥보드 같은 탈것, 반려동물은 안 돼요.\n음식과 음료는 정해진 휴게 구역에서만 먹을 수 있어요. (안내: https://comicw.net/e/341/8)"
+        },
+        {
           "title": "환불",
-          "body": "온라인 입장권은 행사 당일에는 취소·환불이 안 돼요."
+          "body": "행사 9~3일 전에 취소하면 30% 수수료가 붙고, 2일 전부터는 환불이 안 돼요.\n여러 장 중 일부만 취소하거나 날짜·종류를 바꿀 수는 없어요."
         }
       ],
       "guideSource": "https://comicw.net/shop/item.php?it_id=1794361687",
       "boothMap": {
-        "link": "https://comicw.net/map/",
-        "note": "아직 341회 동아리 배치도가 올라오지 않았어요. 공개되면 코믹월드 동아리 배치도 페이지에서 볼 수 있어요.",
+        "link": "https://comicw.net/map/341/",
+        "note": "341회 동아리 배치도는 코믹월드 공식 배치도 페이지에서 볼 수 있어요. 아직 배치도가 보이지 않으면 공개 전이에요. 배치도는 변경될 수 있어요.",
         "source": "https://comicw.net/map/"
       }
     },
@@ -12260,21 +12268,21 @@
       ],
       "startDate": "2027-01-28",
       "endDate": "2027-01-31",
-      "hours": "11:00 ~ 18:00",
+      "hours": "11:00 ~ 18:00 (입장 마감 17:30)",
       "venue": "코엑스(COEX) D홀",
       "address": "서울 강남구 영동대로 513",
       "lat": 37.5118,
       "lng": 127.0592,
       "region": "서울",
-      "price": "현장 성인 12,000원 / 청소년 8,000원 / 사전 구매 9,000원",
+      "price": "현장 성인 12,000원 / 청소년 8,000원 / 사전 구매 9,000원 (1월 26일까지)",
       "description": "일러스트 작가·브랜드의 창작물을 소개하는 일러스트레이션 페어. 화방 특별전 '케일페 화방'이 새로 열려요.",
       "image": "",
-      "source": "https://www.coex.co.kr/?p=62849",
+      "source": "https://k-illustrationfair.com/page/51",
       "links": {
         "homepage": "https://www.k-illustrationfair.com/",
         "instagram": "",
         "x": "",
-        "ticket": ""
+        "ticket": "https://front.maketicket.co.kr/ticket/GD2610556"
       }
     },
     {
@@ -12425,21 +12433,21 @@
       ],
       "startDate": "2027-01-30",
       "endDate": "2027-01-30",
-      "hours": "",
+      "hours": "11:00 ~ 16:00",
       "venue": "양재 aT센터",
       "address": "서울 서초구 강남대로 27",
       "lat": 37.4688,
       "lng": 127.0391,
       "region": "서울",
-      "price": "",
+      "price": "9,000 ~ 10,000원",
       "description": "창작·2차 창작 동인 행사.",
       "image": "",
-      "source": "https://dongne.co/events?status=upcoming",
+      "source": "https://dongne.co/events/df2701",
       "links": {
-        "homepage": "https://dongne.co/",
+        "homepage": "https://dongne.co/events/df2701",
         "instagram": "",
         "x": "https://x.com/dong_ne",
-        "ticket": ""
+        "ticket": "https://dongne.co/events/df2701"
       }
     },
     {
@@ -12450,21 +12458,21 @@
       ],
       "startDate": "2027-01-31",
       "endDate": "2027-01-31",
-      "hours": "",
+      "hours": "11:00 ~ 16:00",
       "venue": "양재 aT센터",
       "address": "서울 서초구 강남대로 27",
       "lat": 37.4688,
       "lng": 127.0391,
       "region": "서울",
-      "price": "",
+      "price": "9,000 ~ 10,000원",
       "description": "소설 원작 작품을 다루는 동인 온리전.",
       "image": "",
-      "source": "https://dongne.co/events?status=upcoming",
+      "source": "https://dongne.co/events/novel07",
       "links": {
-        "homepage": "https://dongne.co/",
+        "homepage": "https://dongne.co/events/novel07",
         "instagram": "",
         "x": "https://x.com/dong_ne",
-        "ticket": ""
+        "ticket": "https://dongne.co/events/novel07"
       }
     },
     {
@@ -12611,15 +12619,15 @@
       "lat": 37.6688,
       "lng": 126.7453,
       "region": "경기",
-      "price": "",
-      "description": "온라인 게임 파이널판타지14의 한국 팬 페스티벌. 세부 프로그램과 티켓 일정은 아직 발표 전이에요.\n(지도 위치는 대략적인 위치예요)",
+      "price": "일반 티켓 275,000원 / 우선 입장 티켓 297,000원 (1,000장 한정) · 둘 다 이틀권",
+      "description": "온라인 게임 파이널판타지14의 한국 팬 페스티벌. 티켓은 2027년 3월 12일까지 티켓링크에서 팔고, 게임 계정으로 멤버십 코드를 먼저 받아야 해요(한 사람당 2매까지). 세부 프로그램은 아직 발표 전이에요.\n(지도 위치는 대략적인 위치예요)",
       "image": "",
-      "source": "https://www.gamevu.co.kr/news/articleView.html?idxno=58292",
+      "source": "https://www.ff14.co.kr/events/Fanfest2027/Ticket",
       "links": {
-        "homepage": "",
+        "homepage": "https://www.ff14.co.kr/events/Fanfest2027",
         "instagram": "",
         "x": "",
-        "ticket": ""
+        "ticket": "https://www.ff14.co.kr/events/Fanfest2027/Ticket"
       }
     },
     {
@@ -12672,6 +12680,31 @@
         "instagram": "",
         "x": "https://x.com/comicw",
         "ticket": "https://comicw.net/shop/"
+      }
+    },
+    {
+      "id": "dfesta-37",
+      "name": "제37회 디.페스타",
+      "categories": [
+        "동인·코스프레"
+      ],
+      "startDate": "2027-04-24",
+      "endDate": "2027-04-25",
+      "hours": "11:00 ~ 16:00",
+      "venue": "양재 aT센터",
+      "address": "서울 서초구 강남대로 27",
+      "lat": 37.4688,
+      "lng": 127.0391,
+      "region": "서울",
+      "price": "10,000원",
+      "description": "창작·2차 창작 동인 행사. 일요일에는 게임 온리전 '제8회 오락관', TRPG 온리전 '다이스 페스타 #6', '제9회 어나더 스테이지'도 함께 열려요.",
+      "image": "",
+      "source": "https://dongne.co/events/df2704",
+      "links": {
+        "homepage": "https://dongne.co/events/df2704",
+        "instagram": "",
+        "x": "https://x.com/dong_ne",
+        "ticket": ""
       }
     }
   ]
