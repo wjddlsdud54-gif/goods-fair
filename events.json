@@ -1,6 +1,6 @@
 {
   "_안내": "행사 정보는 공식 사이트·보도자료·행사 캘린더에서 모은 것입니다. 시간·가격이 비어 있는 행사는 아직 발표되지 않은 것이에요. 방문 전에 꼭 공식 공지를 확인하세요.",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-24",
   "events": [
     {
       "id": "biaf-2026",
@@ -12511,21 +12511,21 @@
       ],
       "startDate": "2027-02-13",
       "endDate": "2027-02-14",
-      "hours": "",
+      "hours": "11:00부터 (얼리 입장 10:30)",
       "venue": "수원메쎄 (전관)",
       "address": "경기 수원시 권선구 세화로134번길 37",
       "lat": 37.2652,
       "lng": 126.9997,
       "region": "경기",
-      "price": "",
-      "description": "만화·애니메이션 동인 행사. 회지·굿즈 부스와 코스프레를 즐길 수 있어요.",
+      "price": "일반·코스어 사전 7,000원 / 현장 10,000원 · 코스어 패키지 사전 10,000원 / 현장 15,000원 · 얼리 입장 사전 14,000원 / 현장 20,000원",
+      "description": "만화·애니메이션 동인 행사. 회지·굿즈 부스와 코스프레를 즐길 수 있어요.\n사전 할인은 토요일권 1월 18일(월) 18시, 일요일권 2월 12일(금) 18시까지예요.",
       "image": "",
-      "source": "https://comicw.net/booth",
+      "source": "https://comicw.net/shop/1797991818",
       "links": {
         "homepage": "https://comicw.net/",
         "instagram": "",
         "x": "https://x.com/comicw",
-        "ticket": "https://comicw.net/shop/"
+        "ticket": "https://comicw.net/shop/1797991818"
       }
     },
     {
@@ -12562,21 +12562,21 @@
       ],
       "startDate": "2027-02-27",
       "endDate": "2027-02-28",
-      "hours": "",
+      "hours": "11:00부터 (얼리 입장 10:30)",
       "venue": "벡스코(BEXCO) 제1전시장",
       "address": "부산 해운대구 APEC로 55",
       "lat": 35.1691,
       "lng": 129.136,
       "region": "부산",
-      "price": "",
-      "description": "만화·애니메이션 동인 행사. 회지·굿즈 부스와 코스프레를 즐길 수 있어요.\n주최 측이 남부 지역 행사 개최가 어려울 수 있다고 알린 적이 있어요. 가기 전에 공식 공지를 꼭 확인해 주세요.",
+      "price": "일반·코스어 사전 7,000원 / 현장 10,000원 · 코스어 패키지 사전 10,000원 / 현장 15,000원 · 얼리 입장 사전 14,000원 / 현장 20,000원",
+      "description": "만화·애니메이션 동인 행사. 회지·굿즈 부스와 코스프레를 즐길 수 있어요.\n12월 23일에 입장권 사전 예매가 열렸어요. 사전 할인은 토요일권 2월 1일(월) 18시, 일요일권 2월 26일(금) 18시까지예요.",
       "image": "",
-      "source": "https://comicw.net/booth",
+      "source": "https://comicw.net/shop/1797992182",
       "links": {
         "homepage": "https://comicw.net/",
         "instagram": "",
         "x": "https://x.com/comicw",
-        "ticket": "https://comicw.net/shop/"
+        "ticket": "https://comicw.net/shop/1797992182"
       }
     },
     {
