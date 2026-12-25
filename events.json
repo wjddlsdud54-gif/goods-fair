@@ -1,6 +1,6 @@
 {
   "_안내": "행사 정보는 공식 사이트·보도자료·행사 캘린더에서 모은 것입니다. 시간·가격이 비어 있는 행사는 아직 발표되지 않은 것이에요. 방문 전에 꼭 공식 공지를 확인하세요.",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "events": [
     {
       "id": "biaf-2026",
@@ -9180,6 +9180,31 @@
       }
     },
     {
+      "id": "cosncomic-97",
+      "name": "제97회 코스앤코믹 페스티벌",
+      "categories": [
+        "동인·코스프레"
+      ],
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-27",
+      "hours": "",
+      "venue": "서울랜드",
+      "address": "경기 과천시 광명로 181",
+      "lat": 37.4342,
+      "lng": 127.0206,
+      "region": "경기",
+      "price": "",
+      "description": "서울랜드에서 코스어·사진가·관람객이 함께 모이는 코스프레 행사. 코스프레 무대 참가자도 따로 모집해요.\n일정은 바뀔 수 있으니 공식 카페를 확인하세요.\n(지도 위치는 대략적인 위치예요)",
+      "image": "",
+      "source": "https://cosly.link/evt/cmxzzj17k01cr01kf0cyg9fj4",
+      "links": {
+        "homepage": "https://cafe.naver.com/coscomic",
+        "instagram": "",
+        "x": "https://x.com/cos_comic/status/2105567947205001725",
+        "ticket": ""
+      }
+    },
+    {
       "id": "comicworld-341-ilsan",
       "name": "코믹월드 341 일산",
       "categories": [
@@ -9232,9 +9257,35 @@
       ],
       "guideSource": "https://comicw.net/shop/item.php?it_id=1794361687",
       "boothMap": {
-        "link": "https://comicw.net/map/341/",
-        "note": "341회 동아리 배치도는 코믹월드 공식 배치도 페이지에서 볼 수 있어요. 아직 배치도가 보이지 않으면 공개 전이에요. 배치도는 변경될 수 있어요.",
-        "source": "https://comicw.net/map/"
+        "link": "https://comicw.net/free/18333",
+        "note": "배치도 0.7 버전이 코믹월드 공지(https://comicw.net/free/18333)에 공개됐어요. 공식 동아리 배치도 페이지(https://comicw.net/map/341/)에서 지도를 확대하면 부스 번호가 보여요. 배치도는 변경될 수 있어요.",
+        "source": "https://comicw.net/free?ft=notice"
+      }
+    },
+    {
+      "id": "tcon-2",
+      "name": "제2회 T-CON (티콘)",
+      "categories": [
+        "게임",
+        "캐릭터·굿즈"
+      ],
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "hours": "",
+      "venue": "용산컨벤션센터 2층",
+      "address": "서울 용산구 한강로3가 40-950",
+      "lat": 37.5298,
+      "lng": 126.965,
+      "region": "서울",
+      "price": "",
+      "description": "트레이딩 카드 게임(TCG) 카드쇼. 포켓몬·원피스·바이스 슈발츠 카드 등을 사고팔 수 있어요. 용산역 1번 출구에서 걸어서 2분쯤이에요. 대중교통을 이용해 주세요.\n(지도 위치는 대략적인 위치예요)",
+      "image": "",
+      "source": "https://taku.co.kr/",
+      "links": {
+        "homepage": "https://taku.co.kr/",
+        "instagram": "https://www.instagram.com/tcon.official/",
+        "x": "",
+        "ticket": "https://taku.co.kr/booking"
       }
     },
     {
@@ -9455,6 +9506,31 @@
       }
     },
     {
+      "id": "cosncomic-98",
+      "name": "제98회 코스앤코믹 페스티벌",
+      "categories": [
+        "동인·코스프레"
+      ],
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-31",
+      "hours": "",
+      "venue": "서울랜드",
+      "address": "경기 과천시 광명로 181",
+      "lat": 37.4342,
+      "lng": 127.0206,
+      "region": "경기",
+      "price": "",
+      "description": "서울랜드에서 코스어·사진가·관람객이 함께 모이는 코스프레 행사. 코스프레 무대 참가자도 따로 모집해요.\n일정은 바뀔 수 있으니 공식 카페를 확인하세요.\n(지도 위치는 대략적인 위치예요)",
+      "image": "",
+      "source": "https://cosly.link/evt/cmxzzkbiu01da01kfwktd8y9p",
+      "links": {
+        "homepage": "https://cafe.naver.com/coscomic",
+        "instagram": "",
+        "x": "https://x.com/cos_comic/status/2120839549291266173",
+        "ticket": ""
+      }
+    },
+    {
       "id": "novel-only-07",
       "name": "아아─, 이것이 『소설』이라는 것이다. Chapter 7",
       "categories": [
@@ -9584,6 +9660,56 @@
       }
     },
     {
+      "id": "cosncomic-99",
+      "name": "제99회 코스앤코믹 페스티벌",
+      "categories": [
+        "동인·코스프레"
+      ],
+      "startDate": "2027-02-27",
+      "endDate": "2027-02-28",
+      "hours": "",
+      "venue": "서울랜드",
+      "address": "경기 과천시 광명로 181",
+      "lat": 37.4342,
+      "lng": 127.0206,
+      "region": "경기",
+      "price": "",
+      "description": "서울랜드에서 열리는 코스프레 행사. 일반 관람객은 사전 등록 없이 현장에서 표를 살 수 있어요. 2월 행사 포스터를 서울랜드 매표소에 보여주면 놀이공원 입장권 할인을 받을 수 있어요.\n코스프레 무대는 따로 신청하고 심사를 받아야 해요(12월 31일 마감, 1월 10일 발표).\n일정은 바뀔 수 있으니 공식 카페를 확인하세요.\n(지도 위치는 대략적인 위치예요)",
+      "image": "",
+      "source": "https://cosly.link/evt/cmy03kk0v033u01kfse5p8cra",
+      "links": {
+        "homepage": "https://cafe.naver.com/coscomic",
+        "instagram": "",
+        "x": "https://x.com/cos_comic",
+        "ticket": ""
+      }
+    },
+    {
+      "id": "furryjoa-2027",
+      "name": "퍼리조아 2027",
+      "categories": [
+        "동인·코스프레"
+      ],
+      "startDate": "2027-02-27",
+      "endDate": "2027-02-28",
+      "hours": "",
+      "venue": "고양국제청소년문화센터",
+      "address": "경기 고양시 일산동구 애니골길 97",
+      "lat": 37.6775,
+      "lng": 126.7914,
+      "region": "경기",
+      "price": "",
+      "description": "퍼리(수인) 팬과 퍼슈터가 모이는 퍼리 컨벤션.",
+      "image": "",
+      "source": "https://cosly.link/evt/cmxzzls7201dv01kf58s763qc",
+      "links": {
+        "homepage": "https://furryjoa.com/",
+        "instagram": "",
+        "x": "",
+        "ticket": ""
+      }
+    },
+    {
       "id": "handmadefesta-goyang-illust-2027",
       "name": "핸드메이드 페스타 2027 × 고양일러스트레이션페어 V.1",
       "categories": [
@@ -9658,6 +9784,32 @@
         "instagram": "",
         "x": "https://x.com/comicw",
         "ticket": "https://comicw.net/shop/"
+      }
+    },
+    {
+      "id": "tendo-jeon-2027",
+      "name": "텐도전 – 보여줘, 너의 아리스와 케이를",
+      "categories": [
+        "게임",
+        "동인·코스프레"
+      ],
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-27",
+      "hours": "10:30 ~ 16:00 (일반 입장 11:00부터)",
+      "venue": "올댓마인드 문래점 2층",
+      "address": "서울 영등포구 문래로 55",
+      "lat": 37.5175,
+      "lng": 126.895,
+      "region": "서울",
+      "price": "",
+      "description": "블루 아카이브의 텐도 아리스·케이를 주제로 팬이 직접 여는 온리 행사(비공식).\n코스프레는 할 수 있지만 무대·탈의실·분장실이 없고, 현장에서 옷을 갈아입으면 안 돼요. 2층까지 계단만 있고 주차는 안 돼요. 14세 미만은 보호자와 함께 와야 해요.\n티켓 판매와 입장 방법은 나중에 공지돼요.\n(지도 위치는 대략적인 위치예요)",
+      "image": "",
+      "source": "https://cosly.link/evt/cmy0r9v2h0a1x01kfhimt6l0l",
+      "links": {
+        "homepage": "https://ariskei.net/event/",
+        "instagram": "",
+        "x": "https://x.com/ariskei0325",
+        "ticket": ""
       }
     },
     {
