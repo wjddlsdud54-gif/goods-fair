@@ -1,32 +1,7 @@
 {
   "_안내": "행사 정보는 공식 사이트·보도자료·행사 캘린더에서 모은 것입니다. 시간·가격이 비어 있는 행사는 아직 발표되지 않은 것이에요. 방문 전에 꼭 공식 공지를 확인하세요.",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "events": [
-    {
-      "id": "biaf-2026",
-      "name": "부천국제애니메이션페스티벌 BIAF2026",
-      "categories": [
-        "애니·만화"
-      ],
-      "startDate": "2026-10-23",
-      "endDate": "2026-10-27",
-      "hours": "",
-      "venue": "한국만화박물관 등 부천 일대",
-      "address": "경기 부천시 원미구 길주로 1",
-      "lat": 37.5077,
-      "lng": 126.7445,
-      "region": "경기",
-      "price": "프로그램별 상이",
-      "description": "국내외 장편·단편 애니메이션 상영과 다양한 부대행사가 열리는 애니메이션 영화제.",
-      "image": "",
-      "source": "https://www.biaf.or.kr/kr/",
-      "links": {
-        "homepage": "https://www.biaf.or.kr/kr/",
-        "instagram": "",
-        "x": "",
-        "ticket": ""
-      }
-    },
     {
       "id": "illustkorea-incheon-2026",
       "name": "2026 인천 일러스트코리아",
@@ -9531,6 +9506,32 @@
       }
     },
     {
+      "id": "jumpzip-live-pixel-market-2",
+      "name": "점집 2회 Live Pixel Market (픽셀아트 온리전)",
+      "categories": [
+        "일러스트",
+        "동인·코스프레"
+      ],
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-31",
+      "hours": "11:00 ~ 17:00",
+      "venue": "도잉아트 (지하 1층)",
+      "address": "서울 서초구 (3호선 남부터미널역 4-2번 출구에서 걸어서 5분쯤)",
+      "lat": 37.4851,
+      "lng": 127.0164,
+      "region": "서울",
+      "price": "10,000원 (한 장으로 이틀 모두 입장, 온라인 사전 구매 또는 현장 구매)",
+      "description": "픽셀아트 작품과 굿즈를 사고파는 픽셀아트 온리전의 두 번째 행사. 작가 부스(30팀 안팎), 개발 중인 국내 도트 게임 시연, 칩튠·게임 음악 DJ 공연이 있어요.\n(지도 위치는 대략적인 위치예요)",
+      "image": "",
+      "source": "https://www.newswire.co.kr/newsRead.php?no=1050215",
+      "links": {
+        "homepage": "https://jumpzip.app",
+        "instagram": "",
+        "x": "https://x.com/JumpZipOfficial",
+        "ticket": ""
+      }
+    },
+    {
       "id": "novel-only-07",
       "name": "아아─, 이것이 『소설』이라는 것이다. Chapter 7",
       "categories": [
@@ -9809,6 +9810,31 @@
         "homepage": "https://ariskei.net/event/",
         "instagram": "",
         "x": "https://x.com/ariskei0325",
+        "ticket": ""
+      }
+    },
+    {
+      "id": "illustkorea-suwon-2027",
+      "name": "2027 수원 일러스트코리아",
+      "categories": [
+        "일러스트"
+      ],
+      "startDate": "2027-04-23",
+      "endDate": "2027-04-25",
+      "hours": "",
+      "venue": "수원메쎄",
+      "address": "경기 수원시 권선구 세화로134번길 37",
+      "lat": 37.2652,
+      "lng": 126.9997,
+      "region": "경기",
+      "price": "",
+      "description": "일러스트·디자인·아트 작가와 브랜드의 작품·굿즈를 보고 사는 일러스트 전시 행사.\n일정은 바뀔 수 있으니 공식 홈페이지를 확인하세요.",
+      "image": "",
+      "source": "https://illustrationkorea.co.kr/coex/media/notice/?mod=document&uid=219",
+      "links": {
+        "homepage": "https://illustrationkorea.co.kr/suwon/",
+        "instagram": "https://www.instagram.com/illustrationkorea/",
+        "x": "",
         "ticket": ""
       }
     },

@@ -2,6 +2,31 @@
   "_안내": "끝난 지 60일이 지난 행사를 보관하는 곳이에요. 앱의 지난 행사 아카이브에 연도별로 보여요.",
   "events": [
     {
+      "id": "biaf-2026",
+      "name": "부천국제애니메이션페스티벌 BIAF2026",
+      "categories": [
+        "애니·만화"
+      ],
+      "startDate": "2026-10-23",
+      "endDate": "2026-10-27",
+      "hours": "",
+      "venue": "한국만화박물관 등 부천 일대",
+      "address": "경기 부천시 원미구 길주로 1",
+      "lat": 37.5077,
+      "lng": 126.7445,
+      "region": "경기",
+      "price": "프로그램별 상이",
+      "description": "국내외 장편·단편 애니메이션 상영과 다양한 부대행사가 열리는 애니메이션 영화제.",
+      "image": "",
+      "source": "https://www.biaf.or.kr/kr/",
+      "links": {
+        "homepage": "https://www.biaf.or.kr/kr/",
+        "instagram": "",
+        "x": "",
+        "ticket": ""
+      }
+    },
+    {
       "id": "comicworld-338-suwon",
       "name": "코믹월드 338 수원",
       "categories": [
